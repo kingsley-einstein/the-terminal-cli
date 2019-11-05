@@ -1,0 +1,9 @@
+{
+  "prompt": {
+    "terminal": true,
+    "prompt": "$ "
+  },
+  "api": {
+    "url": "http://185.21.216.182:18000"
+  }
+}

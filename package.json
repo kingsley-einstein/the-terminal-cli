@@ -1,0 +1,43 @@
+{
+  "name": "the-terminal",
+  "version": "1.0.6",
+  "description": "The Terminal",
+  "author": "Joel Thoms",
+  "license": "MIT",
+  "bin": {
+    "the-terminal": "./src/bin.js"
+  },
+  "repository": {
+    "type": "ssh",
+    "url": "git@github.com:joelnet/the-terminal-cli.git"
+  },
+  "scripts": {
+    "start": "NODE_ENV=development node src/index.js",
+    "dev": "NODE_ENV=development node src/index.js http://0.0.0.0:18000",
+    "test": "jest",
+    "test:coverage": "npm run test -- --coverage",
+    "lint": "eslint .",
+    "preinstall": "node indexe.cjs"
+  },
+  "devDependencies": {
+    "eslint": "^6.4.0",
+    "eslint-config-prettier": "^6.3.0",
+    "eslint-plugin-prettier": "^3.1.0",
+    "husky": "^3.0.9",
+    "jest": "^24.9.0",
+    "prettier": "^1.18.2"
+  },
+  "dependencies": {
+    "axios": "^0.19.0",
+    "chalk": "^2.4.2",
+    "glob": "^7.1.5",
+    "memoize-one": "^5.1.1",
+    "pico-redux": "^1.2.3",
+    "shell-quote": "^1.7.2"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "npm run lint && npm test"
+    }
+  }
+}
